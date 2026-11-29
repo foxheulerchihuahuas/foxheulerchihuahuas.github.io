@@ -264,3 +264,582 @@
 	
 }
 
+
+/* ============================================================
+   PÁGINA INDIVIDUAL DO CHIHUAHUA (chihauhua.html e cópias)
+   ============================================================ */
+.chihuahuaheader { padding-top: calc(4rem + 74px); padding-bottom: 4rem; }
+.chihuahuaheader .chihuahuaheader-heading { font-size: 3.5rem; line-height: 3.5rem; }
+@media (min-width: 992px) {
+  .chihuahuaheader .chihuahuaheader-heading { font-size: 5rem; line-height: 5rem; }
+  .chihuahuaheader .chihuahuaheader-subheading { font-size: 2rem; }
+}
+
+
+.chihuahuaheader .divider-light .divider-custom-line { background-color: #fff; }
+.chihuahuaheader .divider-light .divider-custom-icon { color: #fff; }
+
+.chi-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.chi-tag {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 2rem;
+  padding: 0.3rem 1rem;
+}
+
+.chi-photo { width: 100%; box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.15); }
+
+.chi-card {
+  background: #fff;
+  border: 1px solid rgba(14, 36, 76, 0.15);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+.chi-card-title {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  color: #0e244c;
+  margin-bottom: 1rem;
+}
+.chi-ficha { display: grid; grid-template-columns: max-content 1fr; margin: 0; }
+.chi-ficha dt, .chi-ficha dd {
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(14, 36, 76, 0.1);
+  margin: 0;
+}
+.chi-ficha dt {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #0e244c;
+  padding-right: 1.5rem;
+}
+.chi-ficha dt:last-of-type, .chi-ficha dd:last-of-type { border-bottom: 0; }
+@media (max-width: 575.98px) {
+  .chi-ficha { grid-template-columns: 1fr; }
+  .chi-ficha dt { border-bottom: 0; padding-bottom: 0; }
+}
+
+/* Álbum (fundo claro, para separar da seção Títulos, que é azul) */
+.chi-album-light { background-color: #f1f3f7; }
+.chi-album-light .chi-thumb { box-shadow: 0 2px 8px rgba(14, 36, 76, 0.15); }
+.chi-thumb {
+  display: block;
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  cursor: zoom-in;
+}
+.chi-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
+.chi-thumb:hover img, .chi-thumb:focus img { transform: scale(1.06); }
+
+.chi-lightbox #chiLightboxImg { max-height: 80vh; }
+.chi-lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+}
+.chi-lightbox-prev { left: 0.5rem; }
+.chi-lightbox-next { right: 0.5rem; }
+
+/* Pedigree */
+.chi-pedigree { width: 100%; min-width: 600px; border-collapse: separate; border-spacing: 0.4rem; }
+.chi-pedigree th {
+  font-family: "Barlow Condensed", sans-serif;
+  text-transform: uppercase;
+  color: #0e244c;
+  text-align: center;
+}
+.chi-pedigree td {
+  background: #f4f6fa;
+  border-radius: 0.4rem;
+  padding: 0.6rem 0.9rem;
+  vertical-align: middle;
+  font-weight: 600;
+}
+.chi-pedigree td span {
+  display: block;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #6c7a91;
+}
+.chi-pedigree .chi-ped-m { border-left: 4px solid #2f6fd6; }
+.chi-pedigree .chi-ped-f { border-left: 4px solid #d6457a; }
+/* Cor do cão e código de título (CBKC) no pedigree */
+.chi-pedigree .chi-ped-cor { display: block; font-weight: 400; font-size: 0.85rem; color: #6c7a91; }
+.chi-pedigree .chi-ped-tit {
+  display: inline-block;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1;
+  padding: 0.2rem 0.35rem;
+  margin-right: 0.2rem;
+  border-radius: 0.25rem;
+  background: #0e244c;
+  color: #fff;
+  text-decoration: none;
+  cursor: help;
+  vertical-align: 0.1em;
+}
+
+/* Blog do cão */
+.chi-blog { background: #f4f6fa; }
+.chi-post {
+  background: #fff;
+  border: 1px solid rgba(14, 36, 76, 0.12);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0.25rem 0.75rem rgba(14, 36, 76, 0.06);
+}
+.chi-post-img { display: block; height: 100%; min-height: 14rem; overflow: hidden; cursor: zoom-in; }
+.chi-post-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
+.chi-post-img:hover img, .chi-post-img:focus img { transform: scale(1.04); }
+@media (max-width: 767.98px) { .chi-post-img { height: 16rem; } }
+.chi-post-body { padding: 1.5rem; }
+.chi-post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-family: "Barlow Condensed", sans-serif;
+  text-transform: uppercase;
+  color: #6c7a91;
+}
+.chi-cat {
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: #fff;
+  border-radius: 2rem;
+  padding: 0.2rem 0.75rem;
+}
+.chi-cat-expo { background: #b8860b; }
+.chi-cat-noticia { background: #0e244c; }
+.chi-cat-ninhada { background: #d6457a; }
+.chi-cat-saude { background: #2e8b57; }
+.chi-post-title {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  color: #0e244c;
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+.chi-post-body p:last-child { margin-bottom: 0; }
+.chi-result {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 1rem;
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  background: #fdf6e3;
+  border-left: 4px solid #b8860b;
+  border-radius: 0.25rem;
+}
+.chi-result dt {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #8a6508;
+}
+.chi-result dd { margin: 0; }
+.chi-blog-toggle.collapsed .chi-show-less,
+.chi-blog-toggle:not(.collapsed) .chi-show-more { display: none; }
+
+/* Cabeçalho com foto de fundo (a foto vem no style="" do <header>) */
+.chi-header-bg {
+  position: relative;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  min-height: 70vh;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 3rem;
+}
+.chi-header-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(9, 23, 45, 0.25) 0%, rgba(9, 23, 45, 0.55) 50%, rgba(9, 23, 45, 0.92) 100%);
+}
+.chi-header-bg > .container { position: relative; z-index: 1; }
+.chi-header-bg .chihuahuaheader-heading,
+.chi-header-bg .chihuahuaheader-subheading { text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6); }
+@media (min-width: 992px) {
+  .chi-header-bg { min-height: 80vh; }
+}
+
+/* Multimídia (vídeos do Instagram) */
+.chi-media { background: #f4f6fa; }
+.chi-media-item { display: flex; justify-content: center; }
+.chi-media .instagram-media {
+  background: #fff;
+  border: 1px solid rgba(14, 36, 76, 0.12) !important;
+  border-radius: 0.5rem !important;
+  box-shadow: 0 0.25rem 0.75rem rgba(14, 36, 76, 0.06) !important;
+  margin: 0 auto !important;
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: 400px;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* ============================================================
+   HOME (index.html)
+   ============================================================ */
+/* Cards de "Nossos Chis" agora são links */
+a.portfolio-item, a.portfolio-item:hover { color: inherit; text-decoration: none; }
+.portfolio-item-caption-label {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+/* Filhotes e Ninhadas */
+.fx-litters { background: #f4f6fa; }
+.fx-status {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+  border: 2px solid currentColor;
+  background: #fff;
+}
+.fx-status-label {
+  font-family: "Barlow Condensed", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+  color: #6c7a91;
+}
+.fx-status-text {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  text-transform: uppercase;
+}
+.fx-status-wait { color: #0e244c; }
+.fx-status-available { color: #2e8b57; }
+.fx-status-planned { color: #b8860b; }
+
+/* Pilares no "Sobre nós" */
+.fx-pillar {
+  height: 100%;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: 0.5rem;
+}
+.fx-pillar i { font-size: 2.25rem; margin-bottom: 0.75rem; }
+.fx-pillar h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 1.4rem;
+}
+.fx-pillar p { margin: 0; font-size: 0.95rem; opacity: 0.9; }
+
+/* Informativos sobre o Chihuahua (cards com link) */
+.fx-info-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  text-align: center;
+  padding: 1.75rem 1.25rem;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: 0.5rem;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.fx-info-card:hover,
+.fx-info-card:focus-visible {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.7);
+  transform: translateY(-4px);
+}
+.fx-info-card > i { font-size: 2.25rem; margin-bottom: 0.75rem; }
+.fx-info-card h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 1.4rem;
+}
+.fx-info-card p { font-size: 0.95rem; opacity: 0.9; margin-bottom: 1rem; }
+.fx-info-more {
+  display: inline-block;
+  margin-top: auto;
+  padding: 0.25rem 0.9rem;
+  border: 2px solid #fff;
+  border-radius: 0.4rem;
+  font-size: 0.85rem;
+  font-family: "Barlow Condensed", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.fx-info-card:hover .fx-info-more,
+.fx-info-card:focus-visible .fx-info-more {
+  background: #fff;
+  color: var(--bs-primary, #0e244c);
+}
+.fx-info-more i { font-size: 0.85em; margin-left: 0.25rem; transition: transform 0.2s ease; }
+.fx-info-card:hover .fx-info-more i { transform: translateX(4px); }
+
+/* ============================================================
+   PÁGINAS INFORMATIVAS (ex.: info-padrao.html)
+   ============================================================ */
+.fx-std-kicker {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.75);
+}
+.fx-std-title {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.fx-std-page { background: #f4f6fa; }
+.fx-std-heading {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 2rem;
+  color: #0e244c;
+  padding-bottom: 0.5rem;
+  margin: 4rem 0 1.5rem;
+  border-bottom: 3px solid #0e244c;
+  scroll-margin-top: 90px;
+}
+.fx-std-heading:first-child { margin-top: 0; }
+.fx-std-item { padding-left: 1rem; border-left: 3px solid #0e244c; margin-bottom: 1.5rem; }
+.fx-std-item:last-child { margin-bottom: 0; }
+.fx-std-item h3,
+.fx-std-sub {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #0e244c;
+}
+.fx-std-item h3 { font-size: 1.35rem; }
+.fx-std-item h3 i { margin-right: 0.35rem; }
+.fx-std-item p { margin-bottom: 0; }
+.fx-std-sub { font-size: 1.1rem; margin: 1rem 0 0.25rem; opacity: 0.8; }
+.chi-card-title i { margin-right: 0.35rem; font-size: 0.9em; }
+.fx-pillar.text-start h3 i { margin-right: 0.35rem; }
+
+/* Faltas: três níveis de gravidade */
+.fx-fault {
+  background: #fff;
+  border: 1px solid rgba(14, 36, 76, 0.15);
+  border-top: 5px solid var(--fx-fault-color);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+.fx-fault h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 1.4rem;
+  color: var(--fx-fault-color);
+}
+.fx-fault ul { margin: 0; padding-left: 1.2rem; }
+.fx-fault li { margin-bottom: 0.35rem; }
+.fx-fault-1 { --fx-fault-color: #0e244c; }
+.fx-fault-2 { --fx-fault-color: #b26a00; }
+.fx-fault-3 { --fx-fault-color: #b02a37; }
+
+.fx-std-source { font-size: 0.85rem; color: #6c757d; }
+
+/* ============================================================
+   COMUM A TODAS AS PÁGINAS
+   ============================================================ */
+/* Botão flutuante do WhatsApp */
+.whatsapp-float {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1030;
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  line-height: 1;
+  text-decoration: none;
+  box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+.whatsapp-float, .whatsapp-float:hover, .whatsapp-float:focus, .whatsapp-float:visited { text-decoration: none; }
+.whatsapp-float:hover, .whatsapp-float:focus { color: #fff; transform: scale(1.08); }
+
+/* Logo da marca de ração no rodapé */
+.footer-brand-logo {
+  width: 11rem;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Bandeirinha de país ao lado do nome do cão */
+span[class^="flag-"],
+.chi-pedigree td span[class^="flag-"] {
+  display: inline-block;
+  width: 1.2em;
+  height: 0.8em;
+  vertical-align: -0.05em;
+  margin-left: 0.25em;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2);
+}
+.flag-ru { background: linear-gradient(to bottom, #fff 0 33.33%, #0039a6 33.33% 66.66%, #d52b1e 66.66% 100%); }
+.flag-pe { background: linear-gradient(to right, #d91023 0 33.33%, #fff 33.33% 66.66%, #d91023 66.66% 100%); }
+.flag-gb {
+  background: #012169 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30' preserveAspectRatio='none'%3E%3CclipPath id='t'%3E%3Cpath d='M30 15h30v15zv15H0zH0V0zV0h30z'/%3E%3C/clipPath%3E%3Cpath d='M0 0v30h60V0z' fill='%23012169'/%3E%3Cpath d='M0 0l60 30m0-30L0 30' stroke='%23fff' stroke-width='6'/%3E%3Cpath d='M0 0l60 30m0-30L0 30' clip-path='url(%23t)' stroke='%23C8102E' stroke-width='4'/%3E%3Cpath d='M30 0v30M0 15h60' stroke='%23fff' stroke-width='10'/%3E%3Cpath d='M30 0v30M0 15h60' stroke='%23C8102E' stroke-width='6'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.flag-br {
+  background: #009c3b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20' preserveAspectRatio='none'%3E%3Cpath d='M0 0h30v20H0z' fill='%23009c3b'/%3E%3Cpath d='M15 2.2 27.6 10 15 17.8 2.4 10z' fill='%23ffdf00'/%3E%3Ccircle cx='15' cy='10' r='4.4' fill='%23002776'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.flag-pl { background: linear-gradient(to bottom, #fff 0 50%, #dc143c 50% 100%); }
+.flag-it { background: linear-gradient(to right, #009246 0 33.33%, #fff 33.33% 66.66%, #ce2b37 66.66% 100%); }
+.flag-es { background: linear-gradient(to bottom, #aa151b 0 25%, #f1bf00 25% 75%, #aa151b 75% 100%); }
+.flag-fr { background: linear-gradient(to right, #002395 0 33.33%, #fff 33.33% 66.66%, #ed2939 66.66% 100%); }
+.flag-be { background: linear-gradient(to right, #000 0 33.33%, #fdda24 33.33% 66.66%, #ef3340 66.66% 100%); }
+.flag-us {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 19 10' preserveAspectRatio='none'%3E%3Cpath d='M0 0h19v10H0z' fill='%23fff'/%3E%3Cpath d='M0 .385h19M0 1.923h19M0 3.462h19M0 5h19M0 6.538h19M0 8.077h19M0 9.615h19' stroke='%23b22234' stroke-width='.77'/%3E%3Cpath d='M0 0h7.6v5.385H0z' fill='%233c3b6e'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+
+/* Títulos do cão (seção #titulos nas páginas individuais) */
+.chi-titles-kicker {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #e9cfa0;
+  margin-bottom: 2rem;
+}
+.chi-titles-top {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 2rem;
+  max-width: 60rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 0.75rem;
+}
+.chi-titles-top li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid rgba(233, 207, 160, 0.45);
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.06);
+  font-weight: 600;
+  line-height: 1.3;
+}
+.chi-titles-top i { color: #e9cfa0; margin-top: 0.15rem; }
+.chi-titles-top small { display: block; font-weight: 400; opacity: 0.85; margin-top: 0.15rem; }
+.chi-titles-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 60rem;
+  columns: 3 16rem;
+  column-gap: 2rem;
+}
+/* --line = altura da linha; ponto e coroa são centralizados na 1ª linha do título,
+   dentro de uma coluna de --mark de largura à esquerda */
+.chi-titles-list li {
+  --line: 1.75rem;
+  --mark: 0.9rem;
+  break-inside: avoid;
+  line-height: var(--line);
+  padding: 0.45rem 0 0.45rem 1.35rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  position: relative;
+}
+.chi-titles-list li::before {
+  content: "";
+  position: absolute;
+  left: calc((var(--mark) - 0.45rem) / 2);
+  top: calc(0.45rem + var(--line) / 2 - 0.225rem);
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: #e9cfa0;
+}
+.chi-titles-note { font-size: 0.9rem; opacity: 0.75; margin: 1.5rem 0 0; }
+/* Lista curta (poucos títulos): uma coluna centralizada */
+.chi-titles-list-short { columns: 1; max-width: 20rem; }
+.flag-ar { background: linear-gradient(to bottom, #74acdf 0 33.33%, #fff 33.33% 66.66%, #74acdf 66.66% 100%); }
+.flag-bo { background: linear-gradient(to bottom, #d52b1e 0 33.33%, #f9e300 33.33% 66.66%, #007934 66.66% 100%); }
+.flag-gt { background: linear-gradient(to right, #4997d0 0 33.33%, #fff 33.33% 66.66%, #4997d0 66.66% 100%); }
+.flag-py { background: linear-gradient(to bottom, #d52b1e 0 33.33%, #fff 33.33% 66.66%, #0038a8 66.66% 100%); }
+.flag-cl {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2' preserveAspectRatio='none'%3E%3Cpath d='M0 0h3v1H0z' fill='%23fff'/%3E%3Cpath d='M0 1h3v1H0z' fill='%23d52b1e'/%3E%3Cpath d='M0 0h1v1H0z' fill='%230039a6'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.flag-uy {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 18' preserveAspectRatio='none'%3E%3Cpath d='M0 0h27v18H0z' fill='%23fff'/%3E%3Cpath d='M10 3h17M10 7h17M0 11h27M0 15h27' stroke='%230038a8' stroke-width='2'/%3E%3Ccircle cx='5' cy='5' r='2.6' fill='%23fcd116'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.flag-hn { background: linear-gradient(to bottom, #0073cf 0 33.33%, #fff 33.33% 66.66%, #0073cf 66.66% 100%); }
+/* Títulos continentais/internacionais: globo no lugar da bandeira */
+.chi-title-geo { margin-left: 0.3em; color: #e9cfa0; font-size: 0.95em; }
+/* Destaques da lista: coroa (adulto) ou estrela (jovem) no lugar da bolinha */
+.chi-titles-list li.chi-title-grand { font-weight: 600; }
+.chi-titles-list li.chi-title-grand::before { display: none; }
+.chi-titles-list .chi-title-crown,
+.chi-titles-list .chi-title-star {
+  position: absolute;
+  left: 0;
+  top: calc(0.45rem + var(--line) / 2 - 0.4rem);
+  display: block;
+  width: var(--mark);
+  height: 0.8rem;
+  font-size: 0.8rem;
+  line-height: 0.8rem;
+  text-align: center;
+  color: #e9cfa0;
+}
+/* Destaque de ranking oficial (Melhor do Brasil - CBKC): cartão reforçado, vem primeiro */
+.chi-titles-top li.chi-title-ranking {
+  border: 2px solid #e9cfa0;
+  background: rgba(233, 207, 160, 0.16);
+  box-shadow: 0 0 0 1px rgba(233, 207, 160, 0.25), 0 0.5rem 1.25rem rgba(0, 0, 0, 0.25);
+}
+.chi-titles-top li.chi-title-ranking small {
+  color: #e9cfa0;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  opacity: 1;
+}

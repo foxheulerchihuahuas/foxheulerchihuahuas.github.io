@@ -1,27 +1,56 @@
 <!DOCTYPE html>
+<!--
+  ============================================================
+  MODELO DE PÁGINA INDIVIDUAL - FOXHEULER CHIHUAHUAS
+  ============================================================
+  Como usar:
+  1. Copie este arquivo e renomeie com o nome do cão (ex.: betao.html).
+     Apague a linha <meta name="robots" content="noindex"> e inclua a página no sitemap.xml.
+  2. Substitua tudo que estiver em [COLCHETES] pelos dados do chihuahua.
+  3. Fotos: crie a pasta img/chihuahuas/[nome]/ e coloque as imagens.
+     - capa:  img/chihuahuas/[nome]-capa.jpg (a mesma usada na home)
+     - álbum: img/chihuahuas/[nome]/01.jpg, 02.jpg, 03.jpg ...
+     (Enquanto não houver fotos, o modelo usa betao-capa.jpg como exemplo.)
+  4. Para mais fotos no álbum, duplique um bloco "FOTO" da seção Álbum.
+     Para publicar no blog, veja as instruções no início da seção Blog.
+  5. Linhas da ficha que não se aplicam podem ser apagadas.
+  6. Na home (index.html), aponte o card do cão para esta página.
+  ============================================================
+-->
 <html lang="pt-br">
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
         <meta name="author" content="Guilherme Vieira">
-		<meta name="keywords" content="foxheuler, chihuahua, chihuahua pelo curto, chihuahua pelo longo, chis, canil, canil chihuahua rj, filhotes, matrizes, padreadores" />
-		<meta name="description" content="Canil Foxheuler - Canil criador especializado na raça Chihuahua localizado no estado do Rio de Janeiro.  Site com informações sobre os nossos chihuahuas, noticias, filhotes, ninhadas, saúde, estrutura, cães do canil, nossos padreadores e matrizes." />
-        <title>Foxheuler Chihuahuas - Criação especializada da raça Chihuahua</title>
+        <meta name="keywords" content="foxheuler, chihuahua, [nome], chihuahua pelo curto, chihuahua pelo longo, canil chihuahua rj" />
+        <meta name="description" content="[Nome] ([Nome de pedigree]) - Chihuahua do Canil Foxheuler, criação especializada da raça Chihuahua no Rio de Janeiro." />
+        <title>[Nome] - Foxheuler Chihuahuas</title>
+        <meta name="robots" content="noindex" /><!-- MODELO: apague esta linha nas páginas dos cães -->
+        <link rel="canonical" href="https://foxheulerchihuahuas.github.io/[arquivo].html" />
+        <!-- Prévia do link no WhatsApp / Instagram / Facebook -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Foxheuler Chihuahuas" />
+        <meta property="og:locale" content="pt_BR" />
+        <meta property="og:title" content="[Nome] - Foxheuler Chihuahuas" />
+        <meta property="og:description" content="[Nome de pedigree] - Chihuahua do Canil Foxheuler, criação especializada da raça no Rio de Janeiro." />
+        <meta property="og:url" content="https://foxheulerchihuahuas.github.io/[arquivo].html" />
+        <meta property="og:image" content="https://foxheulerchihuahuas.github.io/img/chihuahuas/betao-capa.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
         <!-- Favicon-->
         <link rel="icon" type="image/x-icon" href="img/favicon.ico" />
         <!-- Font Awesome icons (free 7.0 version)-->
         <script src="https://kit.fontawesome.com/2862250e67.js" crossorigin="anonymous"></script>
         <!-- Google fonts-->
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
         <!-- Core theme CSS (includes Bootstrap) -->
         <link href="css/styles.css" rel="stylesheet" />
-		<link href="css/foxheuler.css" rel="stylesheet">
+        <link href="css/foxheuler.css" rel="stylesheet">
     </head>
     <body id="page-top">
-	<nav class="navbar navbar-expand-lg bg-secondary text-uppercase fixed-top" id="mainNav">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg bg-secondary text-uppercase fixed-top" id="mainNav">
             <div class="container">
                 <a class="navbar-brand" href="index.html#page-top">Foxheuler Chihuahuas</a>
                 <button class="navbar-toggler text-uppercase text-light font-weight-bold bg-primary rounded" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
@@ -31,91 +60,419 @@
                 <div class="collapse navbar-collapse" id="navbarResponsive">
                     <ul class="navbar-nav ms-auto">
                         <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-2 rounded" href="#info">Informações</a></li>
+                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-2 rounded" href="#titulos">Títulos</a></li>
+                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-2 rounded" href="#multimidia">Multimídia</a></li>
                         <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-2 rounded" href="#album">Álbum</a></li>
-						<li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-2 rounded" href="#pedigree">Pedigree</a></li>
-						<li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-1 rounded" href="https://wa.me/5521975778691?text=Ol%C3%A1%2C%20Gostaria%20de%20informa%C3%A7%C3%B5es" target="_blank"><i class="fa fa-fw fa-whatsapp"></i> <span class="d-lg-none">Whatsapp</span></a></li>
-						<li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-1 rounded" href="mailto:foxheulerchihuahuas@gmail.com" target="_blank"><i class="fa-regular fa-envelope"></i> <span class="d-lg-none">E-mail</span></a></li>
-						<li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-1 rounded" href="https://www.instagram.com/foxheulerchihuahuas" target="_blank"><i class="fa fa-fw fa-instagram"></i> <span class="d-lg-none">Instagram</span></a></li>
-						<li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-1 rounded" href="https://www.facebook.com/guilhermevmv" target="_blank"><i class="fab fa-fw fa-facebook-f"></i> <span class="d-lg-none">Facebook</span></a></li>
-						<li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-1 rounded" href="https://www.tiktok.com/@guilhermevmvieira" target="_blank"><i class="fa-brands fa-tiktok"></i> <span class="d-lg-none">TikTok</span></a></li> 
+                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-2 rounded" href="#blog">Blog</a></li>
+                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-2 rounded" href="#pedigree">Pedigree</a></li>
+                        <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-2 rounded" href="index.html#portfolio"><i class="fa-solid fa-arrow-left"></i> Nossos chis</a></li>
                     </ul>
                 </div>
             </div>
         </nav>
-	<!-- chihuahuaheader-->
-        <header class="chihuahuaheader bg-primary text-center">
+
+        <!-- ===================== CABEÇALHO ===================== -->
+        <!-- Foto de fundo do cabeçalho: troque o caminho em url(...) (pode ser a mesma foto de capa da home) -->
+        <header class="chihuahuaheader chi-header-bg bg-primary text-center" style="background-image: url('img/chihuahuas/betao-capa.jpg');">
             <div class="container d-flex align-items-center flex-column">
-                <h1 class="chihuahuaheader-heading kalam-bold text-light mb-0">nome</h1>
-				<h2 class="chihuahuaheader-heading text-uppercase text-light mb-0">nome_pedigree</h2>   
+                <h1 class="chihuahuaheader-heading kalam-bold text-light mb-2">[Nome]</h1>
+                <h2 class="chihuahuaheader-subheading text-uppercase text-light mb-0">[Nome de pedigree]</h2>
+                <div class="divider-custom divider-light">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+                <!-- Etiquetas rápidas: sexo / pelagem / função -->
+                <div class="chi-tags">
+                    <span class="chi-tag"><i class="fa-solid fa-mars"></i> [Macho / Fêmea]</span>
+                    <span class="chi-tag"><i class="fa-solid fa-paw"></i> [Pelo curto / Pelo longo]</span>
+                    <span class="chi-tag"><i class="fa-regular fa-star"></i> [Padreador / Matriz / Filhote]</span>
+                </div>
             </div>
         </header>
-		<!-- pagina chihuahua info -->
-		<section class="page-section info" id="info">
-		   <div class="container">
-			<h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Informações</h2> 
-			<div class="divider-custom divider-dark">
+
+        <!-- ===================== INFORMAÇÕES ===================== -->
+        <section class="page-section info" id="info">
+            <div class="container">
+                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Informações</h2>
+                <div class="divider-custom divider-dark">
                     <div class="divider-custom-line"></div>
                     <div class="divider-custom-icon"><i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i></div>
                     <div class="divider-custom-line"></div>
                 </div>
 
-			   
-			   <div class="card mb-3" style="">
-				  <div class="row g-0">
-					<div class="col-md-5">
-					  <img src="img/portfolio/cabin.png" class="img-fluid rounded-start" alt="...">
-					</div>
-					<div class="col-md-7">
-					  <ul class="list-group list-group-flush">
-						<li class="list-group-item">An item</li>
-						<li class="list-group-item">A second item</li>
-						<li class="list-group-item">A third item</li>
-					  </ul>
-					</div>
-				  </div>
-				</div>
-			   
-			</div>			   
+                <div class="row g-4 align-items-start">
+                    <!-- Foto principal -->
+                    <div class="col-lg-5">
+                        <img class="img-fluid rounded chi-photo" src="img/chihuahuas/betao-capa.jpg" alt="[Nome]" />
+                    </div>
+                    <!-- Ficha técnica -->
+                    <div class="col-lg-7">
+                        <div class="chi-card">
+                            <dl class="chi-ficha">
+                                <dt>Nome de pedigree</dt> <dd>[Nome de pedigree]</dd>
+                                <dt>Sexo</dt>             <dd>[Macho / Fêmea]</dd>
+                                <dt>Nascimento</dt>       <dd>[dd/mm/aaaa]</dd>
+                                <dt>Pelagem e cor</dt>    <dd>[Pelo curto / Pelo longo] - [Cor]</dd>
+                                <dt>Peso</dt>             <dd>± [x,x] kg</dd>
+                                <dt>Criador</dt>          <dd>[Canil de origem]</dd>
+                                <dt>Pai</dt>              <dd>[Nome do pai]</dd>
+                                <dt>Mãe</dt>              <dd>[Nome da mãe]</dd>
+                                <dt>Títulos</dt>          <dd>[Títulos e premiações]</dd>
+                                <dt>Saúde</dt>            <dd>[Exames / testes realizados]</dd>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
 
+                <!-- Sobre -->
+                <div class="row justify-content-center mt-5">
+                    <div class="col-lg-9">
+                        <h3 class="chi-card-title text-uppercase text-center">Sobre [Nome]</h3>
+                        <p class="lead text-center">[Texto sobre o temperamento, a história e as características do cão.]</p>
+                    </div>
+                </div>
+            </div>
         </section>
-        <!-- pagina chihuahua info -->
-		
-		<!-- pagina chihuahua album -->
-		<section class="page-section album" id="album">
-		   <div class="container">
-			<h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Álbum de fotos</h2> 
-			<div class="divider-custom divider-dark">
+
+        <!-- ===================== TÍTULOS ===================== -->
+        <!--
+          Títulos e conquistas do cão.
+          - Frase de destaque (chi-titles-kicker): ex. "Multi Campeão" / "Multi Campeã".
+          - Destaques (chi-titles-top): prêmios principais, em cartões com troféu. Se não houver, apague o bloco <ul class="chi-titles-top">.
+            Para uma segunda linha menor no cartão, use <small>: Melhor Chihuahua Absoluto<small>Exposição Nacional da Raça</small>
+          - Lista (chi-titles-list): um <li> por título.
+            Ordem (adulto): Campeão Internacional, Vencedor das Américas e Caribe, Grande Campeão, Campeão, outros Vencedor.
+            Depois a mesma ordem para Jovem; por fim Filhote e Inicial.
+            Os 3 primeiros grupos levam marcador e negrito: coroa no adulto, estrela no jovem.
+              Adulto: <li class="chi-title-grand"><i class="fa-solid fa-crown chi-title-crown" aria-hidden="true"></i>Grande Campeão ...</li>
+              Jovem:  <li class="chi-title-grand"><i class="fa-solid fa-star chi-title-star" aria-hidden="true"></i>Jovem Campeão Internacional ...</li>
+          - Bandeira do país do título (depois do nome): <span class="flag-br" role="img" aria-label="Brasil" title="Brasil"></span>
+            Disponíveis: flag-br, flag-ar, flag-bo, flag-cl, flag-gt, flag-py, flag-uy (e as do pedigree). Títulos continentais (Pan-americano, Latino-americano...) usam
+            <i class="fa-solid fa-earth-americas chi-title-geo" role="img" aria-label="Título continental" title="Título continental"></i>;
+            Internacional/Intercontinental usam <i class="fa-solid fa-globe chi-title-geo" role="img" aria-label="Título internacional" title="Título internacional"></i>.
+          - Título pendente: coloque * no fim do nome e mantenha a nota "* em homologação"; se não houver, apague a nota.
+          - Cão sem títulos: apague esta seção inteira e o item "Títulos" do menu.
+        -->
+        <section class="page-section bg-primary text-light chi-titles" id="titulos">
+            <div class="container">
+                <h2 class="page-section-heading text-center text-uppercase text-light mb-0">Títulos</h2>
+                <div class="divider-custom divider-light">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+                <p class="chi-titles-kicker text-center">[Multi Campeão / Multi Campeã]</p>
+                <ul class="chi-titles-top">
+                    <li><i class="fa-solid fa-trophy" aria-hidden="true"></i><span>[Prêmio em destaque]<small>[Exposição ou detalhe]</small></span></li>
+                    <li><i class="fa-solid fa-trophy" aria-hidden="true"></i><span>[Prêmio em destaque]</span></li>
+                </ul>
+                <ul class="chi-titles-list">
+                    <li class="chi-title-grand"><i class="fa-solid fa-crown chi-title-crown" aria-hidden="true"></i>[Grande Campeão ...]</li>
+                    <li>[Título]</li>
+                    <li>[Título]</li>
+                    <li>[Título]*</li>
+                </ul>
+                <p class="chi-titles-note text-center">* em homologação</p>
+            </div>
+        </section>
+
+        <!-- ===================== MULTIMÍDIA ===================== -->
+        <!--
+          Vídeos do Instagram (reels ou posts).
+          Para incluir um vídeo:
+          1. No Instagram, abra o vídeo > "..." > "Copiar link".
+             (ex.: https://www.instagram.com/reel/ABC123xyz/)
+          2. Copie um bloco "VÍDEO" abaixo e cole o link nos DOIS lugares marcados [LINK DO INSTAGRAM].
+          3. Apague do link o que vier depois do "?" (ex.: ?igsh=...).
+          Se não houver vídeos, apague a seção inteira e o item "Multimídia" do menu.
+        -->
+        <section class="page-section chi-media" id="multimidia">
+            <div class="container">
+                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Multimídia</h2>
+                <div class="divider-custom divider-dark">
                     <div class="divider-custom-line"></div>
                     <div class="divider-custom-icon"><i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i></div>
                     <div class="divider-custom-line"></div>
                 </div>
 
-			   
-			   <div class="card mb-3" style="">
-				  <div class="row g-0">
-					<div class="col-md-5">
-					  <img src="img/portfolio/cabin.png" class="img-fluid rounded-start" alt="...">
-					</div>
-					<div class="col-md-7">
-					  <ul class="list-group list-group-flush">
-						<li class="list-group-item">An item</li>
-						<li class="list-group-item">A second item</li>
-						<li class="list-group-item">A third item</li>
-					  </ul>
-					</div>
-				  </div>
-				</div>
-			   
-			</div>			   
+                <div class="row g-4 justify-content-center">
+                    <!-- VÍDEO (duplique este bloco para cada vídeo) -->
+                    <div class="col-md-6 col-lg-4 chi-media-item">
+                        <blockquote class="instagram-media" data-instgrm-permalink="[LINK DO INSTAGRAM]" data-instgrm-version="14">
+                            <a href="[LINK DO INSTAGRAM]" target="_blank"><i class="fa fa-fw fa-instagram"></i> Ver este vídeo no Instagram</a>
+                        </blockquote>
+                    </div>
+                    <!-- VÍDEO -->
+                    <div class="col-md-6 col-lg-4 chi-media-item">
+                        <blockquote class="instagram-media" data-instgrm-permalink="[LINK DO INSTAGRAM]" data-instgrm-version="14">
+                            <a href="[LINK DO INSTAGRAM]" target="_blank"><i class="fa fa-fw fa-instagram"></i> Ver este vídeo no Instagram</a>
+                        </blockquote>
+                    </div>
+                    <!-- VÍDEO -->
+                    <div class="col-md-6 col-lg-4 chi-media-item">
+                        <blockquote class="instagram-media" data-instgrm-permalink="[LINK DO INSTAGRAM]" data-instgrm-version="14">
+                            <a href="[LINK DO INSTAGRAM]" target="_blank"><i class="fa fa-fw fa-instagram"></i> Ver este vídeo no Instagram</a>
+                        </blockquote>
+                    </div>
+                </div>
 
+                <div class="text-center mt-5">
+                    <a class="btn btn-primary" href="https://www.instagram.com/foxheulerchihuahuas" target="_blank"><i class="fa fa-fw fa-instagram"></i> Mais vídeos no nosso Instagram</a>
+                </div>
+            </div>
         </section>
-        <!-- pagina chihuahua album -->
-	<div class="copyright py-4 text-center text-white">
-		<div class="container"><small>Foxheuler Chihuahuas &copy; Guilherme Vieira &amp; Egberto Rosillo</small></div>
-	</div>
-	<!-- Bootstrap core JS-->
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-	<!-- Core theme JS-->
-	<script src="js/scripts.js"></script>
+
+        <!-- ===================== ÁLBUM ===================== -->
+        <section class="page-section chi-album-light" id="album">
+            <div class="container">
+                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Álbum de fotos</h2>
+                <div class="divider-custom divider-dark">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+
+                <div class="row g-3">
+                    <!-- FOTO (duplique este bloco para cada foto) -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <a class="chi-thumb" href="img/chihuahuas/betao-capa.jpg" data-caption="[Legenda da foto]">
+                            <img src="img/chihuahuas/betao-capa.jpg" alt="[Legenda da foto]" loading="lazy" />
+                        </a>
+                    </div>
+                    <!-- FOTO -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <a class="chi-thumb" href="img/chihuahuas/betao-capa.jpg" data-caption="[Legenda da foto]">
+                            <img src="img/chihuahuas/betao-capa.jpg" alt="[Legenda da foto]" loading="lazy" />
+                        </a>
+                    </div>
+                    <!-- FOTO -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <a class="chi-thumb" href="img/chihuahuas/betao-capa.jpg" data-caption="[Legenda da foto]">
+                            <img src="img/chihuahuas/betao-capa.jpg" alt="[Legenda da foto]" loading="lazy" />
+                        </a>
+                    </div>
+                    <!-- FOTO -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <a class="chi-thumb" href="img/chihuahuas/betao-capa.jpg" data-caption="[Legenda da foto]">
+                            <img src="img/chihuahuas/betao-capa.jpg" alt="[Legenda da foto]" loading="lazy" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== BLOG ===================== -->
+        <!--
+          Mini-blog do cão. Publicações mais recentes primeiro.
+          - Para publicar: copie um bloco "PUBLICAÇÃO" e cole logo abaixo de "INÍCIO DAS PUBLICAÇÕES".
+          - Categorias sugeridas (classe da etiqueta):
+              chi-cat-expo (Exposição) | chi-cat-noticia (Notícia) | chi-cat-ninhada (Ninhada) | chi-cat-saude (Saúde)
+          - O quadro "Resultado" é opcional: use só em publicações de exposição.
+          - Sem foto? Use o modelo "PUBLICAÇÃO SEM FOTO".
+          - As publicações a partir da 4ª ficam dentro de "PUBLICAÇÕES ANTERIORES"
+            e aparecem ao clicar no botão "Ver publicações anteriores".
+        -->
+        <section class="page-section chi-blog" id="blog">
+            <div class="container">
+                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Blog do [Nome]</h2>
+                <div class="divider-custom divider-dark">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+
+                        <!-- ========== INÍCIO DAS PUBLICAÇÕES ========== -->
+
+                        <!-- PUBLICAÇÃO (exposição, com foto e resultado) -->
+                        <article class="chi-post">
+                            <div class="row g-0">
+                                <div class="col-md-5">
+                                    <a class="chi-post-img" href="img/chihuahuas/betao-capa.jpg" data-caption="[Legenda da foto]">
+                                        <img src="img/chihuahuas/betao-capa.jpg" alt="[Legenda da foto]" loading="lazy" />
+                                    </a>
+                                </div>
+                                <div class="col-md-7">
+                                    <div class="chi-post-body">
+                                        <div class="chi-post-meta">
+                                            <span class="chi-cat chi-cat-expo"><i class="fa-solid fa-trophy"></i> Exposição</span>
+                                            <time datetime="2026-01-01"><i class="fa-regular fa-calendar"></i> [dd/mm/aaaa]</time>
+                                        </div>
+                                        <h3 class="chi-post-title">[Título da publicação]</h3>
+                                        <p>[Texto da publicação: como foi o dia, comentários do juiz, agradecimentos...]</p>
+                                        <dl class="chi-result">
+                                            <dt>Evento</dt>    <dd>[Nome da exposição] - [Cidade/UF]</dd>
+                                            <dt>Juiz(a)</dt>   <dd>[Nome do juiz]</dd>
+                                            <dt>Resultado</dt> <dd><strong>[Ex.: Melhor da Raça, CAC, BIS...]</strong></dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- PUBLICAÇÃO (notícia com foto) -->
+                        <article class="chi-post">
+                            <div class="row g-0">
+                                <div class="col-md-5">
+                                    <a class="chi-post-img" href="img/chihuahuas/betao-capa.jpg" data-caption="[Legenda da foto]">
+                                        <img src="img/chihuahuas/betao-capa.jpg" alt="[Legenda da foto]" loading="lazy" />
+                                    </a>
+                                </div>
+                                <div class="col-md-7">
+                                    <div class="chi-post-body">
+                                        <div class="chi-post-meta">
+                                            <span class="chi-cat chi-cat-noticia"><i class="fa-regular fa-newspaper"></i> Notícia</span>
+                                            <time datetime="2026-01-01"><i class="fa-regular fa-calendar"></i> [dd/mm/aaaa]</time>
+                                        </div>
+                                        <h3 class="chi-post-title">[Título da publicação]</h3>
+                                        <p>[Texto da publicação.]</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- PUBLICAÇÃO SEM FOTO -->
+                        <article class="chi-post">
+                            <div class="chi-post-body">
+                                <div class="chi-post-meta">
+                                    <span class="chi-cat chi-cat-ninhada"><i class="fa-solid fa-paw"></i> Ninhada</span>
+                                    <time datetime="2026-01-01"><i class="fa-regular fa-calendar"></i> [dd/mm/aaaa]</time>
+                                </div>
+                                <h3 class="chi-post-title">[Título da publicação]</h3>
+                                <p>[Texto da publicação.]</p>
+                            </div>
+                        </article>
+
+                        <!-- ========== PUBLICAÇÕES ANTERIORES (ficam escondidas) ========== -->
+                        <div class="collapse" id="chiBlogAnteriores">
+
+                            <!-- PUBLICAÇÃO -->
+                            <article class="chi-post">
+                                <div class="chi-post-body">
+                                    <div class="chi-post-meta">
+                                        <span class="chi-cat chi-cat-saude"><i class="fa-solid fa-heart-pulse"></i> Saúde</span>
+                                        <time datetime="2026-01-01"><i class="fa-regular fa-calendar"></i> [dd/mm/aaaa]</time>
+                                    </div>
+                                    <h3 class="chi-post-title">[Título da publicação]</h3>
+                                    <p>[Texto da publicação.]</p>
+                                </div>
+                            </article>
+
+                        </div>
+                        <!-- Se não houver publicações anteriores, apague este botão -->
+                        <div class="text-center">
+                            <button class="btn btn-primary chi-blog-toggle collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#chiBlogAnteriores" aria-expanded="false" aria-controls="chiBlogAnteriores">
+                                <span class="chi-show-more"><i class="fa-solid fa-chevron-down"></i> Ver publicações anteriores</span>
+                                <span class="chi-show-less"><i class="fa-solid fa-chevron-up"></i> Ocultar publicações anteriores</span>
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PEDIGREE ===================== -->
+        <section class="page-section" id="pedigree">
+            <div class="container">
+                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Pedigree</h2>
+                <div class="divider-custom divider-dark">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="chi-pedigree">
+                        <thead>
+                            <tr><th>Pais</th><th>Avós</th><th>Bisavós</th></tr>
+                        </thead>
+                        <tbody>
+                            <!-- Linhagem paterna -->
+                            <tr>
+                                <td rowspan="4" class="chi-ped-m"><span>Pai</span>[Nome do pai]</td>
+                                <td rowspan="2" class="chi-ped-m"><span>Avô paterno</span>[Nome]</td>
+                                <td class="chi-ped-m"><span>Bisavô</span>[Nome]</td>
+                            </tr>
+                            <tr><td class="chi-ped-f"><span>Bisavó</span>[Nome]</td></tr>
+                            <tr>
+                                <td rowspan="2" class="chi-ped-f"><span>Avó paterna</span>[Nome]</td>
+                                <td class="chi-ped-m"><span>Bisavô</span>[Nome]</td>
+                            </tr>
+                            <tr><td class="chi-ped-f"><span>Bisavó</span>[Nome]</td></tr>
+                            <!-- Linhagem materna -->
+                            <tr>
+                                <td rowspan="4" class="chi-ped-f"><span>Mãe</span>[Nome da mãe]</td>
+                                <td rowspan="2" class="chi-ped-m"><span>Avô materno</span>[Nome]</td>
+                                <td class="chi-ped-m"><span>Bisavô</span>[Nome]</td>
+                            </tr>
+                            <tr><td class="chi-ped-f"><span>Bisavó</span>[Nome]</td></tr>
+                            <tr>
+                                <td rowspan="2" class="chi-ped-f"><span>Avó materna</span>[Nome]</td>
+                                <td class="chi-ped-m"><span>Bisavô</span>[Nome]</td>
+                            </tr>
+                            <tr><td class="chi-ped-f"><span>Bisavó</span>[Nome]</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer-->
+        <footer class="footer text-center">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 mb-5 mb-lg-0">
+                        <h4 class="text-uppercase mb-4">Usamos</h4>
+                        <img class="footer-brand-logo" src="img/logo-formula.png" alt="Fórmula Natural" />
+                    </div>
+                    <div class="col-lg-4 mb-5 mb-lg-0">
+                        <h4 class="text-uppercase mb-4">Redes Sociais e Contato</h4>
+                        <a class="btn btn-outline-light btn-social mx-1" href="https://wa.me/5521999423299?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es" target="_blank"><i class="fa fa-fw fa-whatsapp"></i></a>
+                        <a class="btn btn-outline-light btn-social mx-1" href="mailto:foxheulerchihuahuas@gmail.com" target="_blank" aria-label="E-mail"><i class="fa-regular fa-envelope"></i></a>
+                        <a class="btn btn-outline-light btn-social mx-1" href="https://www.instagram.com/foxheulerchihuahuas" target="_blank"><i class="fa fa-fw fa-instagram"></i></a>
+                        <a class="btn btn-outline-light btn-social mx-1" href="https://www.facebook.com/guilhermevmv" target="_blank"><i class="fab fa-fw fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-social mx-1" href="https://www.tiktok.com/@guilhermevmvieira" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                    <div class="col-lg-4">
+                        <h4 class="text-uppercase mb-4">Associação</h4>
+                        <a class="btn btn-outline-light btn-social mx-1" href="http://www.cbkc.com.br" target="_blank"><img class="btn-social-img" src="img/logo-cbkc.png" alt="CBKC logo" border="0"/></a>
+                        <a class="btn btn-outline-light btn-social mx-1" href="http://www.fci.be" target="_blank"><img class="btn-social-img" src="img/logo-fci.png" alt="FCI logo" border="0" /></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Copyright Section-->
+        <div class="copyright py-4 text-center text-white">
+            <div class="container"><small>Foxheuler Chihuahuas &copy; Guilherme Vieira &amp; Egberto Rosillo</small></div>
+        </div>
+
+        <!-- Botão flutuante do WhatsApp -->
+        <a class="whatsapp-float" href="https://wa.me/5521999423299?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es" target="_blank" aria-label="Falar pelo WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+        <!-- Janela de ampliação das fotos do álbum (não precisa editar) -->
+        <div class="modal fade chi-lightbox" id="chiLightbox" tabindex="-1" aria-label="Foto ampliada" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content bg-transparent border-0">
+                    <div class="modal-header border-0 p-0 mb-2"><button class="btn-close btn-close-white ms-auto" type="button" data-bs-dismiss="modal" aria-label="Fechar"></button></div>
+                    <div class="modal-body p-0 text-center">
+                        <img class="img-fluid rounded" id="chiLightboxImg" src="" alt="" />
+                        <p class="text-light mt-3 mb-0" id="chiLightboxCaption"></p>
+                    </div>
+                    <button class="chi-lightbox-nav chi-lightbox-prev" type="button" aria-label="Foto anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="chi-lightbox-nav chi-lightbox-next" type="button" aria-label="Próxima foto"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+        <!-- Incorporação dos vídeos do Instagram (seção Multimídia) -->
+        <script async src="https://www.instagram.com/embed.js"></script>
     </body>
 </html>

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /chihauhua.html
+Disallow: /contato.html
+
+Sitemap: https://foxheulerchihuahuas.github.io/sitemap.xml

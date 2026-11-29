@@ -52,3 +52,44 @@ window.addEventListener('DOMContentLoaded', event => {
     });
 
 });
+
+// Álbum de fotos da página individual: abre a foto ampliada com navegação
+window.addEventListener('DOMContentLoaded', () => {
+    const lightbox = document.getElementById('chiLightbox');
+    const allThumbs = [].slice.call(document.querySelectorAll('.chi-thumb, .chi-post-img'));
+    if (!lightbox || !allThumbs.length) {
+        return;
+    }
+    // Cada seção (álbum, blog) navega só entre as suas próprias fotos
+    let thumbs = allThumbs;
+    const modal = new bootstrap.Modal(lightbox);
+    const img = document.getElementById('chiLightboxImg');
+    const caption = document.getElementById('chiLightboxCaption');
+    let current = 0;
+
+    const show = (index) => {
+        current = (index + thumbs.length) % thumbs.length;
+        const thumb = thumbs[current];
+        img.src = thumb.getAttribute('href');
+        const thumbImg = thumb.querySelector('img');
+        img.alt = thumb.dataset.caption || (thumbImg ? thumbImg.alt : '');
+        caption.textContent = thumb.dataset.caption || '';
+    };
+
+    allThumbs.forEach((thumb) => {
+        thumb.addEventListener('click', (event) => {
+            event.preventDefault();
+            const section = thumb.closest('section');
+            thumbs = allThumbs.filter((t) => t.closest('section') === section);
+            show(thumbs.indexOf(thumb));
+            modal.show();
+        });
+    });
+
+    lightbox.querySelector('.chi-lightbox-prev').addEventListener('click', () => show(current - 1));
+    lightbox.querySelector('.chi-lightbox-next').addEventListener('click', () => show(current + 1));
+    lightbox.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowLeft') show(current - 1);
+        if (event.key === 'ArrowRight') show(current + 1);
+    });
+});
