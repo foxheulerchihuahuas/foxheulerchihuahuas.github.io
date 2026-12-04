@@ -621,6 +621,7 @@ a.portfolio-item, a.portfolio-item:hover { color: inherit; text-decoration: none
   transform: translateY(-4px);
 }
 .fx-info-card > i { font-size: 2.25rem; margin-bottom: 0.75rem; }
+.fx-info-logo { width: 4rem; height: 4rem; object-fit: contain; margin-bottom: 0.75rem; }
 .fx-info-card h3 {
   font-family: "Barlow Condensed", sans-serif;
   font-weight: 700;
