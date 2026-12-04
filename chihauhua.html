@@ -14,6 +14,8 @@
   4. Para mais fotos no álbum, salve a nova como o próximo número e duplique um bloco "FOTO"
      no INÍCIO da seção Álbum (fotos mais recentes primeiro).
      Para publicar no blog, veja as instruções no início da seção Blog.
+     Fotos dos pais (no pedigree, acima da tabela): img/pedigree/[nome].jpg, quadradas, ~800 px.
+     Enquanto o arquivo não existir, o cartão mostra uma silhueta de cão.
   5. Linhas da ficha que não se aplicam podem ser apagadas.
   6. Na home (index.html), aponte o card do cão para esta página.
   ============================================================
@@ -384,6 +386,30 @@
                     <div class="divider-custom-line"></div>
                     <div class="divider-custom-icon"><i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i> <i class="fa-regular fa-star"></i></div>
                     <div class="divider-custom-line"></div>
+                </div>
+
+                <!-- PAIS: fotos em img/pedigree/[nome].jpg (quadradas, ~800 px). Sem o arquivo, aparece a silhueta. -->
+                <div class="chi-pais">
+                    <div class="row g-3 g-md-4 justify-content-center">
+                        <div class="col-6 col-md-5 col-lg-4">
+                            <figure class="chi-pai chi-ped-m">
+                                <a class="chi-thumb chi-pai-foto" href="img/pedigree/[nome-do-pai].jpg" data-caption="Pai: [Nome do pai]">
+                                    <img src="img/pedigree/[nome-do-pai].jpg" alt="Pai - [Nome do pai]" loading="lazy" onerror="this.closest('.chi-pai').classList.add('chi-sem-foto')" />
+                                    <i class="fa-solid fa-dog chi-pai-silhueta" aria-hidden="true"></i>
+                                </a>
+                                <figcaption><span>Pai</span>[Nome do pai]</figcaption>
+                            </figure>
+                        </div>
+                        <div class="col-6 col-md-5 col-lg-4">
+                            <figure class="chi-pai chi-ped-f">
+                                <a class="chi-thumb chi-pai-foto" href="img/pedigree/[nome-da-mae].jpg" data-caption="Mãe: [Nome da mãe]">
+                                    <img src="img/pedigree/[nome-da-mae].jpg" alt="Mãe - [Nome da mãe]" loading="lazy" onerror="this.closest('.chi-pai').classList.add('chi-sem-foto')" />
+                                    <i class="fa-solid fa-dog chi-pai-silhueta" aria-hidden="true"></i>
+                                </a>
+                                <figcaption><span>Mãe</span>[Nome da mãe]</figcaption>
+                            </figure>
+                        </div>
+                    </div>
                 </div>
 
                 <div class="table-responsive">

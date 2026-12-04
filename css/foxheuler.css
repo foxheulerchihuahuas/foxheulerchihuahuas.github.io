@@ -379,8 +379,10 @@
 .chi-pedigree .chi-ped-m { border-left: 4px solid #2f6fd6; }
 .chi-pedigree .chi-ped-f { border-left: 4px solid #d6457a; }
 /* Cor do cão e código de título (CBKC) no pedigree */
-.chi-pedigree .chi-ped-cor { display: block; font-weight: 400; font-size: 0.85rem; color: #6c7a91; }
-.chi-pedigree .chi-ped-tit {
+.chi-pedigree .chi-ped-cor,
+.chi-pais .chi-ped-cor { display: block; font-weight: 400; font-size: 0.85rem; color: #6c7a91; }
+.chi-pedigree .chi-ped-tit,
+.chi-pais .chi-ped-tit {
   display: inline-block;
   font-family: "Barlow Condensed", sans-serif;
   font-size: 0.75rem;
@@ -395,6 +397,44 @@
   cursor: help;
   vertical-align: 0.1em;
 }
+
+/* Fotos dos pais (parte da seção Pedigree, acima da tabela) */
+.chi-pais { margin-bottom: 2.5rem; }
+.chi-pai {
+  height: 100%;
+  margin: 0;
+  padding: 0.6rem;
+  background: #f4f6fa;
+  border-radius: 0.5rem;
+}
+.chi-pai.chi-ped-m { border-top: 4px solid #2f6fd6; }
+.chi-pai.chi-ped-f { border-top: 4px solid #d6457a; }
+.chi-pai figcaption {
+  padding: 0.7rem 0.3rem 0.2rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+}
+.chi-pai figcaption > span:first-child {
+  display: block;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #6c7a91;
+}
+/* Sem foto ainda: esconde a imagem quebrada e mostra a silhueta, sem ampliar */
+.chi-pai-silhueta { display: none; }
+.chi-sem-foto .chi-pai-foto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e3e8f0;
+  cursor: default;
+  text-decoration: none;
+}
+.chi-sem-foto .chi-pai-foto img { display: none; }
+.chi-sem-foto .chi-pai-silhueta { display: block; font-size: 4.5rem; color: #b5c0d2; }
 
 /* Blog do cão */
 .chi-blog { background: #f4f6fa; }

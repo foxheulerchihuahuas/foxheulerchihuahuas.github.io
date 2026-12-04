@@ -79,8 +79,12 @@ window.addEventListener('DOMContentLoaded', () => {
     allThumbs.forEach((thumb) => {
         thumb.addEventListener('click', (event) => {
             event.preventDefault();
+            // Pai/mãe ainda sem foto (silhueta): não abre
+            if (thumb.closest('.chi-sem-foto')) {
+                return;
+            }
             const section = thumb.closest('section');
-            thumbs = allThumbs.filter((t) => t.closest('section') === section);
+            thumbs = allThumbs.filter((t) => t.closest('section') === section && !t.closest('.chi-sem-foto'));
             show(thumbs.indexOf(thumb));
             modal.show();
         });
