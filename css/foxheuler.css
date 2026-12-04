@@ -764,10 +764,11 @@ span[class^="flag-"],
   border-radius: 0.5rem;
   background: rgba(255, 255, 255, 0.06);
   font-weight: 600;
-  line-height: 1.3;
+  font-size: 1.2rem;
+  line-height: 1.25;
 }
 .chi-titles-top i { color: #e9cfa0; margin-top: 0.15rem; }
-.chi-titles-top small { display: block; font-weight: 400; opacity: 0.85; margin-top: 0.15rem; }
+.chi-titles-top small { display: block; font-size: 0.875rem; font-weight: 400; opacity: 0.85; margin-top: 0.15rem; }
 .chi-titles-list {
   list-style: none;
   padding: 0;
@@ -831,6 +832,7 @@ span[class^="flag-"],
 }
 /* Destaque de ranking oficial (Melhor do Brasil - CBKC): cartão reforçado, vem primeiro */
 .chi-titles-top li.chi-title-ranking {
+  font-size: 1.4rem;
   border: 2px solid #e9cfa0;
   background: rgba(233, 207, 160, 0.16);
   box-shadow: 0 0 0 1px rgba(233, 207, 160, 0.25), 0 0.5rem 1.25rem rgba(0, 0, 0, 0.25);
