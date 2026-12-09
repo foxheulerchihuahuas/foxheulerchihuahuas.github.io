@@ -55,6 +55,27 @@ window.addEventListener('DOMContentLoaded', event => {
 
 // Álbum de fotos da página individual: abre a foto ampliada com navegação
 window.addEventListener('DOMContentLoaded', () => {
+    // Ordem do álbum: 1º fotos de pódio oficial (data-podio), 2º fotos com
+    // a faixa/roseta fora do pódio (data-roseta), depois as demais.
+    // Dentro de cada grupo, mantém a mesma ordem do HTML
+    const destaque = (col) => {
+        const thumb = col.querySelector('.chi-thumb');
+        if (!thumb) return 2;
+        if (thumb.hasAttribute('data-podio')) return 0;
+        if (thumb.hasAttribute('data-roseta')) return 1;
+        return 2;
+    };
+    const rows = new Set();
+    document.querySelectorAll('.chi-thumb[data-podio], .chi-thumb[data-roseta]').forEach((thumb) => {
+        rows.add(thumb.parentElement.parentElement);
+    });
+    rows.forEach((row) => {
+        const cols = [].slice.call(row.children);
+        cols.map((col, i) => ({ col, i, rank: destaque(col) }))
+            .sort((a, b) => a.rank - b.rank || a.i - b.i)
+            .forEach(({ col }) => row.appendChild(col));
+    });
+
     const lightbox = document.getElementById('chiLightbox');
     const allThumbs = [].slice.call(document.querySelectorAll('.chi-thumb, .chi-post-img'));
     if (!lightbox || !allThumbs.length) {

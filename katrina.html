@@ -3,6 +3,8 @@
   Página individual - criada a partir do modelo chihauhua.html
   - capa:  img/chihuahuas/katrina-capa.jpg (a mesma usada na home)
   - álbum: img/chihuahuas/katrina/NN.jpg (1600 px no lado maior; numeração decrescente: a foto mais nova tem o maior número)
+  - destaques no álbum (acrescente no <a class="chi-thumb">): data-podio = foto de pódio oficial (aparece primeiro);
+    data-roseta = foto com a faixa/roseta fora do pódio (vem logo depois das de pódio)
   - para nova foto no álbum, salve como o próximo número (último + 1) e duplique um bloco no INÍCIO da seção Álbum
 -->
 <html lang="pt-br">
@@ -137,7 +139,7 @@
                 </div>
 
                 <div class="row g-3">
-                    <!-- FOTO: para legenda, preencha data-caption (aparece na foto ampliada) -->
+                    <!-- FOTO: para legenda, preencha data-caption (aparece na foto ampliada); pódio oficial: data-podio; faixa/roseta fora do pódio: data-roseta -->
                     <div class="col-6 col-md-4 col-lg-3">
                         <a class="chi-thumb" href="img/chihuahuas/katrina/10.jpg" data-caption="">
                             <img src="img/chihuahuas/katrina/10.jpg" alt="Katrina - foto 10" loading="lazy" />
