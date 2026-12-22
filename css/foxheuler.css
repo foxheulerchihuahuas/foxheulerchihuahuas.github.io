@@ -292,6 +292,20 @@
 }
 
 .chi-photo { width: 100%; box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.15); }
+/* Informações: no desktop a foto acompanha a altura da ficha técnica (recorta sem distorcer);
+   no celular continua inteira, acima da ficha */
+@media (min-width: 992px) {
+  .chi-info-row > .col-lg-5 { position: relative; }
+  .chi-info-row .chi-photo {
+    position: absolute;
+    top: 0;
+    left: calc(var(--bs-gutter-x) * 0.5);
+    width: calc(100% - var(--bs-gutter-x));
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+}
 
 .chi-card {
   background: #fff;
@@ -889,3 +903,23 @@ span[class^="flag-"],
   font-size: 0.75rem;
   opacity: 1;
 }
+/* Super destaque (só ranking adulto em 1º lugar): ocupa a linha inteira, sempre à frente dos
+   demais cartões, com coroa e moldura dourada */
+.chi-titles-top li.chi-title-super {
+  grid-column: 1 / -1;
+  order: -1;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: center;
+  padding: 1.35rem 1.5rem;
+  font-size: 1.6rem;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(rgba(233, 207, 160, 0.18), rgba(233, 207, 160, 0.18)) padding-box,
+    linear-gradient(#09172d, #09172d) padding-box,
+    linear-gradient(135deg, #a8781f, #f6dc84 25%, #c9972f 50%, #f6dc84 75%, #a8781f) border-box;
+  box-shadow: 0 0 1.25rem rgba(214, 170, 60, 0.35), 0 0.5rem 1.25rem rgba(0, 0, 0, 0.3);
+}
+/* coroa centralizada na 1ª linha do título (altura da linha = 1.6rem × 1.25 = 2rem) */
+.chi-titles-top li.chi-title-super > i { color: #f2cf63; font-size: 1.9rem; line-height: 2rem; margin-top: 0; }
+.chi-titles-top li.chi-title-super small { color: #f2cf63; }
