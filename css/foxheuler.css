@@ -923,3 +923,12 @@ span[class^="flag-"],
 /* coroa centralizada na 1ª linha do título (altura da linha = 1.6rem × 1.25 = 2rem) */
 .chi-titles-top li.chi-title-super > i { color: #f2cf63; font-size: 1.9rem; line-height: 2rem; margin-top: 0; }
 .chi-titles-top li.chi-title-super small { color: #f2cf63; }
+/* No celular a coroa ao lado empurra o texto para a direita: coroa em cima, texto centralizado */
+@media (max-width: 575.98px) {
+  .chi-titles-top li.chi-title-super {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 1.25rem 1rem;
+  }
+}
