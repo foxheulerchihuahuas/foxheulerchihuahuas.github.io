@@ -798,7 +798,7 @@ span[class^="flag-"],
   font-weight: 600;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: #e9cfa0;
+  color: #ffc863;
   margin-bottom: 2rem;
 }
 .chi-titles-top {
@@ -815,14 +815,14 @@ span[class^="flag-"],
   align-items: flex-start;
   gap: 0.75rem;
   padding: 1rem 1.25rem;
-  border: 1px solid rgba(233, 207, 160, 0.45);
+  border: 1px solid rgba(255, 200, 99, 0.45);
   border-radius: 0.5rem;
   background: rgba(255, 255, 255, 0.06);
   font-weight: 600;
   font-size: 1.2rem;
   line-height: 1.25;
 }
-.chi-titles-top i { color: #e9cfa0; margin-top: 0.15rem; }
+.chi-titles-top i { color: #ffc863; margin-top: 0.15rem; }
 .chi-titles-top small { display: block; font-size: 0.875rem; font-weight: 400; opacity: 0.85; margin-top: 0.15rem; }
 .chi-titles-list {
   list-style: none;
@@ -851,7 +851,7 @@ span[class^="flag-"],
   width: 0.45rem;
   height: 0.45rem;
   border-radius: 50%;
-  background: #e9cfa0;
+  background: #ffc863;
 }
 .chi-titles-note { font-size: 0.9rem; opacity: 0.75; margin: 1.5rem 0 0; }
 /* Lista curta (poucos títulos): uma coluna centralizada */
@@ -871,7 +871,7 @@ span[class^="flag-"],
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20' preserveAspectRatio='none'%3E%3Cpath d='M0 0h10v20H0z' fill='%23006847'/%3E%3Cpath d='M10 0h10v20H10z' fill='%23fff'/%3E%3Cpath d='M20 0h10v20H20z' fill='%23ce1126'/%3E%3Cellipse cx='15' cy='10' rx='2.6' ry='3' fill='%238c5a2b'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 /* Títulos continentais/internacionais: globo no lugar da bandeira */
-.chi-title-geo { margin-left: 0.3em; color: #e9cfa0; font-size: 0.95em; }
+.chi-title-geo { margin-left: 0.3em; color: #ffc863; font-size: 0.95em; }
 /* Destaques da lista: coroa (adulto) ou estrela (jovem) no lugar da bolinha */
 .chi-titles-list li.chi-title-grand { font-weight: 600; }
 .chi-titles-list li.chi-title-grand::before { display: none; }
@@ -886,17 +886,17 @@ span[class^="flag-"],
   font-size: 0.8rem;
   line-height: 0.8rem;
   text-align: center;
-  color: #e9cfa0;
+  color: #ffc863;
 }
 /* Destaque de ranking oficial (Melhor do Brasil - CBKC): cartão reforçado, vem primeiro */
 .chi-titles-top li.chi-title-ranking {
   font-size: 1.4rem;
-  border: 2px solid #e9cfa0;
-  background: rgba(233, 207, 160, 0.16);
-  box-shadow: 0 0 0 1px rgba(233, 207, 160, 0.25), 0 0.5rem 1.25rem rgba(0, 0, 0, 0.25);
+  border: 2px solid #ffc863;
+  background: rgba(255, 200, 99, 0.16);
+  box-shadow: 0 0 0 1px rgba(255, 200, 99, 0.25), 0 0.5rem 1.25rem rgba(0, 0, 0, 0.25);
 }
 .chi-titles-top li.chi-title-ranking small {
-  color: #e9cfa0;
+  color: #ffc863;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -915,7 +915,7 @@ span[class^="flag-"],
   font-size: 1.6rem;
   border: 2px solid transparent;
   background:
-    linear-gradient(rgba(233, 207, 160, 0.18), rgba(233, 207, 160, 0.18)) padding-box,
+    linear-gradient(rgba(255, 200, 99, 0.18), rgba(255, 200, 99, 0.18)) padding-box,
     linear-gradient(#09172d, #09172d) padding-box,
     linear-gradient(135deg, #a8781f, #f6dc84 25%, #c9972f 50%, #f6dc84 75%, #a8781f) border-box;
   box-shadow: 0 0 1.25rem rgba(214, 170, 60, 0.35), 0 0.5rem 1.25rem rgba(0, 0, 0, 0.3);
