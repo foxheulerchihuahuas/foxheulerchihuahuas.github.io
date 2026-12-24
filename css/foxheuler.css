@@ -269,11 +269,13 @@
    PÁGINA INDIVIDUAL DO CHIHUAHUA (chihauhua.html e cópias)
    ============================================================ */
 .chihuahuaheader { padding-top: calc(4rem + 74px); padding-bottom: 4rem; }
-.chihuahuaheader .chihuahuaheader-heading { font-size: 3.5rem; line-height: 3.5rem; }
-@media (min-width: 992px) {
-  .chihuahuaheader .chihuahuaheader-heading { font-size: 5rem; line-height: 5rem; }
-  .chihuahuaheader .chihuahuaheader-subheading { font-size: 2rem; }
+/* Nome e nome de registro crescem com a largura da tela (mín. no celular, máx. em telas grandes) */
+.chihuahuaheader {
+  --chi-name-size: clamp(3.25rem, 2rem + 6vw, 8rem);
+  --chi-reg-size: clamp(1.25rem, 0.9rem + 1.6vw, 2.5rem);
 }
+.chihuahuaheader .chihuahuaheader-heading { font-size: var(--chi-name-size); line-height: 1; margin-bottom: 0 !important; } /* nome colado ao nome de registro */
+.chihuahuaheader .chihuahuaheader-subheading { font-size: var(--chi-reg-size); }
 
 
 .chihuahuaheader .divider-light .divider-custom-line { background-color: #fff; }
@@ -521,7 +523,9 @@
   background-size: cover;
   background-position: center top;
   background-repeat: no-repeat;
-  min-height: 70vh;
+  /* Conteúdo fica na base: a altura soma o quanto o nome cresceu além do tamanho antigo
+     (3.5rem / 1.45rem no celular; 5rem / 2rem a partir de 992px), para manter a distância do topo */
+  min-height: calc(70vh + var(--chi-name-size) - 3.5rem + (var(--chi-reg-size) - 1.45rem) * 1.2 + 1.5rem); /* +1.5rem: folga extra em cima */
   display: flex;
   align-items: flex-end;
   padding-bottom: 3rem;
@@ -536,7 +540,7 @@
 .chi-header-bg .chihuahuaheader-heading,
 .chi-header-bg .chihuahuaheader-subheading { text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6); }
 @media (min-width: 992px) {
-  .chi-header-bg { min-height: 80vh; }
+  .chi-header-bg { min-height: calc(80vh + var(--chi-name-size) - 5rem + (var(--chi-reg-size) - 2rem) * 1.2 + 1.5rem); }
 }
 
 /* Multimídia (vídeos do Instagram) */
